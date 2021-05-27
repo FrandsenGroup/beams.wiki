@@ -1,1 +1,1 @@
-oooh
+What is the point of a footer?
