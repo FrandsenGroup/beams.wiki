@@ -1,1 +1,1 @@
-What is the point of a footer?
+What is the point of a footer? idk bro
