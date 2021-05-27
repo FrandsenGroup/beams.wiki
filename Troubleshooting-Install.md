@@ -5,3 +5,7 @@ In our experience this typically has to do with competing versions of python on 
 `python -m pip install pyqt5` or `python -m pip install -r python_requirements.txt`
 
 If you typically invoke python with `python3` use that instead.
+
+### (Conda) "PackagesNotFoundError"
+In Anaconda, PyQt5 is simply called PyQt. So instead of `conda install pyqt5` you should use `conda install pyqt`. 
+https://anaconda.org/anaconda/pyqt
