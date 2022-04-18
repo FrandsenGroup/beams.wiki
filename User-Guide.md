@@ -1,14 +1,3 @@
-![beams logo](beams/app/resources/icons/logo.png)
-[![Release](https://img.shields.io/github/release/FrandsenGroup/beams.svg?style=plastic&colorB=68B7EB)]()
-###  Features
-
-- Convert binary data files from multiple µSR facilities.
-- Display and interact with multiple sets of data.
-- Write data to a common file type.
-- Compatible with Linux, Mac and Windows
-
-# BEAMS
-> A simple interface for visualizing and analyzing µSR data.
 
 ## Table of Contents
 - [Getting Started](#getting-started)
@@ -38,34 +27,6 @@
   - [External File Formats](#external-supported-file-formats)
   - [BEAMS File Formats](#beams-file-formats)
 - [Troubleshooting](#troubleshooting)
-
-## Getting Started
-
-### Prerequisites
-- Python 3.6 or greater
-
-### Installation
-- Download or clone this repository.
-- Open a terminal and navigate to the BEAMS folder.
-
-#### Without Anaconda
-- Run the following command to install the package requirements for BEAMS
-```shell
-$ python -m pip install -r python_requirements.txt
-```
-#### Anaconda
-- Run the following command in the anaconda prompt to install requirements.
-```shell
-$ conda install -c anaconda -c conda-forge --file conda_requirements.txt
-```
-
-Start BEAMS for either, once you have navigated to the directory with the following
-```shell
-$ python beams
-```
-
-## User Guide
-
 
 ### Loading Files
 By clicking the [+] button in the top left corner you will launch a prompt with four options of adding files. 
